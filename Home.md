@@ -5,3 +5,5 @@ Cada serie tiene un conjunto de episodios. De cada episodio se requiere su nombr
 Las series son emitidas en diferentes plataformas. De la plataforma se requiere el nombre, el sitio web y el listado de planes y precios que ofrece.
 
 A continuación se mostrará el diagrama de clases creado por mi:
+https://app.genmymodel.com/api/projects/_vsMsoPnMEe2JlLbgf0QSMg/diagrams/_vsMso_nMEe2JlLbgf0QSMg/svg
+
